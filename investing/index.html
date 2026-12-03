@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monthly investing · Market History</title>
+  <meta name="description" content="What a fixed amount invested on the first trading day of every month would have grown to: money put in against value, the gain in dollars and percent, the annualized return and every year since the start.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3a5f'/%3E%3Cpath d='M12 44l12-12 9 7 19-21' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/theme.css">
+  <style>
+    .amount { display: inline-flex; align-items: center; gap: 4px; }
+    .amount input {
+      font: 500 13px var(--sans); color: var(--ink); background: var(--surface);
+      border: 1px solid var(--line-2); border-radius: 7px; padding: 5px 8px; width: 92px;
+    }
+    .tiles { margin: 0 0 16px; }
+    .card + .card { margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="wrap">
+      <header class="page-head">
+        <p class="eyebrow">Market History</p>
+        <h1>Monthly investing</h1>
+        <p class="lede">Put the same amount in every month, whatever the market is doing, and never sell. What would it be worth today? Each contribution buys at the close of the first trading day of the month; the chart compares the money put in with what it was worth along the way.</p>
+        <p class="updated" id="updated"></p>
+      </header>
+
+      <section class="block">
+        <div class="controls">
+          <label class="control">Asset <select id="asset-select"></select></label>
+          <label class="control">Every month <span class="amount">$<input id="amount" type="number" min="1" step="1" inputmode="numeric" value="100"></span></label>
+          <label class="control">From January <select id="from-select"></select></label>
+        </div>
+        <div class="tiles" id="stats"></div>
+        <div class="card">
+          <h3 id="value-title">Value against money put in</h3>
+          <div class="chart" id="value"></div>
+          <div class="legend" id="value-legend"></div>
+        </div>
+        <div class="card">
+          <h3>Gain or loss on the money put in</h3>
+          <div class="chart" id="gain"></div>
+          <p class="note">Value divided by the total contributed so far, minus one, at each month-end. Shaded: US recessions.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Year by year</h2>
+        <p class="sub" id="table-sub"></p>
+        <div class="card table-scroll"><table class="data" id="table"></table></div>
+      </section>
+
+      <section class="block">
+        <h2>Reading it</h2>
+        <div class="prose">
+          <p><strong>Two kinds of return.</strong> The percentage gain compares today's value with everything put in, but the first dollars have been invested for decades and the last ones for a few weeks. The annualized return (money-weighted, or internal rate of return) accounts for that timing: it is the yearly rate a savings account would have needed to end with the same amount from the same deposits.</p>
+          <p><strong>Falls buy more.</strong> A fixed amount buys more shares when prices are low. That is why the gain recovers faster than the index after a crash, and why the bad years early on hurt far less than the same fall near the end, when much more money is at stake.</p>
+          <p><strong>What is left out.</strong> No fees, commissions, taxes or inflation; fractional shares are allowed. ETFs and the assets marked total return include dividends reinvested; indices are price only and so understate what an investor would have earned. The amounts are nominal dollars: $100 in 2000 bought more than $100 does today.</p>
+          <p><strong>Not advice.</strong> This page describes the past. Past performance does not guarantee future results.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../assets/vendor/d3.v7.9.0.min.js"></script>
+  <script src="../assets/core.js"></script>
+  <script src="../assets/pages/investing.js"></script>
+</body>
+</html>

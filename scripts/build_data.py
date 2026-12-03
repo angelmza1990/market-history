@@ -2,7 +2,7 @@
 
     python3 scripts/build_data.py
 
-Writes data/markets.json (every asset: monthly closes, monthly drawdowns, calendar-year
+Writes data/markets.json (every asset: monthly closes, first-trading-day closes, monthly drawdowns, calendar-year
 returns and summary statistics) and data/macro.json (US economic indicators).
 
 Conventions
@@ -72,7 +72,7 @@ def build_asset(spec, today):
     last = rows[-1]
 
     # Monthly closes and the deepest drawdown seen within each month.
-    monthly, dd_monthly = {}, {}
+    monthly, dd_monthly, first_day = {}, {}, {}
     peak, max_dd, peak_date, trough = 0.0, 0.0, rows[0][0], None
     run_peak_date, dd_episode = rows[0][0], None
     for d, v in rows:
@@ -81,6 +81,7 @@ def build_asset(spec, today):
         dd = v / peak - 1
         m = d.strftime("%Y-%m")
         monthly[m] = v
+        first_day.setdefault(m, (d, v))
         dd_monthly[m] = min(dd_monthly.get(m, 0.0), dd)
         if dd < max_dd:
             max_dd, trough, dd_episode = dd, d, run_peak_date
@@ -119,6 +120,8 @@ def build_asset(spec, today):
         "annual": {str(y): r4(r) for y, r in annual.items()},
         "monthly": [[m, round(v, 4)] for m, v in monthly.items()],
         "drawdown": [[m, r4(v)] for m, v in dd_monthly.items()],
+        # Close of the first trading day of each month, for monthly-investing simulations.
+        "firstDay": [[d.isoformat(), round(v, 4)] for d, v in first_day.values()],
         "stats": {
             "ytd": r4(annual.get(ytd_year)) if ytd_year else None,
             "r1y": r4(last[1] / one_year - 1) if one_year else None,
