@@ -13,7 +13,6 @@ ADP,ADP,Automatic Data Processing,Industrials,Human Resource & Employment Servic
 ADSK,ADSK,Autodesk,Information Technology,Application Software
 AEE,AEE,Ameren,Utilities,Multi-Utilities
 AEP,AEP,American Electric Power,Utilities,Electric Utilities
-AES,AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders
 AFL,AFL,Aflac,Financials,Life & Health Insurance
 AIG,AIG,American International Group,Financials,Multi-line Insurance
 AIZ,AIZ,Assurant,Financials,Multi-line Insurance
@@ -386,6 +385,7 @@ REG,REG,Regency Centers,Real Estate,Retail REITs
 REGN,REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology
 RF,RF,Regions Financial Corporation,Financials,Regional Banks
 RJF,RJF,Raymond James Financial,Financials,Investment Banking & Brokerage
+RKT,RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
 RL,RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
 RMD,RMD,ResMed,Health Care,Health Care Equipment
 ROK,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
@@ -403,6 +403,7 @@ SJM,SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats
 SKYD,SKYD,Skydance,Communication Services,Movies & Entertainment
 SLB,SLB,Schlumberger,Energy,Oil & Gas Equipment & Services
 SMCI,SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals"
+SN,SN,SharkNinja,Consumer Discretionary,Household Appliances
 SNA,SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components
 SNDK,SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals"
 SNPS,SNPS,Synopsys,Information Technology,Application Software
@@ -425,7 +426,6 @@ SYY,SYY,Sysco,Consumer Staples,Food Distributors
 T,T,AT&T,Communication Services,Integrated Telecommunication Services
 TDG,TDG,TransDigm Group,Industrials,Aerospace & Defense
 TDY,TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments
-TECH,TECH,Bio-Techne,Health Care,Life Sciences Tools & Services
 TEL,TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services
 TER,TER,Teradyne,Information Technology,Semiconductor Materials & Equipment
 TFC,TFC,Truist Financial,Financials,Diversified Banks
