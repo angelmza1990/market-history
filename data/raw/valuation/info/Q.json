@@ -1,7 +1,7 @@
 {
 "earningsGrowth": -0.137,
 "ebitda": 1647000064,
-"forwardEps": 5.98709,
+"forwardEps": 6.03209,
 "freeCashflow": 696124992,
 "grossMargins": 0.46922,
 "operatingMargins": 0.22914,
@@ -11,6 +11,5 @@
 "returnOnEquity": 0.06981,
 "revenueGrowth": 0.219,
 "totalCash": 1124000000,
-"totalDebt": 4533000192,
-"trailingPegRatio": 1.0642
+"totalDebt": 4533000192
 }

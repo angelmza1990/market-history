@@ -1,6 +1,6 @@
 {
 "earningsGrowth": 0.151,
-"forwardEps": 16.47668,
+"forwardEps": 16.43463,
 "grossMargins": 0.93288004,
 "operatingMargins": 0.19838,
 "payoutRatio": 0.1814,
@@ -10,6 +10,5 @@
 "returnOnEquity": 0.18422002,
 "revenueGrowth": 0.153,
 "totalCash": 15201999872,
-"totalDebt": 6114999808,
-"trailingPegRatio": 0.9798
+"totalDebt": 6114999808
 }

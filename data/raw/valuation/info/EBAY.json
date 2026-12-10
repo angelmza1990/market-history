@@ -6,12 +6,11 @@
 "grossMargins": 0.72172,
 "operatingMargins": 0.21551001,
 "payoutRatio": 0.26639998,
-"pegRatio": 2.3,
+"pegRatio": 2.28,
 "profitMargins": 0.16936001,
 "returnOnAssets": 0.09327,
 "returnOnEquity": 0.46041,
 "revenueGrowth": 0.137,
 "totalCash": 1975000064,
-"totalDebt": 7208999936,
-"trailingPegRatio": 1.5852
+"totalDebt": 7208999936
 }
