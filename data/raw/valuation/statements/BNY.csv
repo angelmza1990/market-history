@@ -13,7 +13,6 @@ date,period,item,value
 2024-12-31,annual,TotalDebt,3.138e+10
 2025-06-30,quarterly,CashAndCashEquivalents,1.50755e+11
 2025-06-30,quarterly,FreeCashFlow,1.838e+09
-2025-06-30,quarterly,OrdinarySharesNumber,7.05241e+08
 2025-06-30,quarterly,TotalDebt,3.6083e+10
 2025-09-30,quarterly,CashAndCashEquivalents,1.19861e+11
 2025-09-30,quarterly,FreeCashFlow,-1.502e+09
@@ -31,6 +30,7 @@ date,period,item,value
 2026-03-31,quarterly,FreeCashFlow,-3.63e+09
 2026-03-31,quarterly,OrdinarySharesNumber,6.86379e+08
 2026-03-31,quarterly,TotalDebt,3.3759e+10
+2026-06-30,quarterly,OrdinarySharesNumber,6.78504e+08
 2026-09-30,quarterly,CashAndCashEquivalents,1.25414e+11
 2026-09-30,quarterly,FreeCashFlow,4.05e+09
 2026-09-30,quarterly,OrdinarySharesNumber,6.72898e+08
