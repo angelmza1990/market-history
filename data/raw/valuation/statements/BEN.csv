@@ -11,6 +11,12 @@ date,period,item,value
 2024-09-30,annual,NormalizedEBITDA,1.7935e+09
 2024-09-30,annual,OrdinarySharesNumber,5.23597e+08
 2024-09-30,annual,TotalDebt,1.30869e+10
+2025-06-30,quarterly,CashAndCashEquivalents,3.957e+09
+2025-06-30,quarterly,CashCashEquivalentsAndShortTermInvestments,3.957e+09
+2025-06-30,quarterly,FreeCashFlow,1.2681e+09
+2025-06-30,quarterly,NormalizedEBITDA,3.801e+08
+2025-06-30,quarterly,OrdinarySharesNumber,5.18374e+08
+2025-06-30,quarterly,TotalDebt,1.32461e+10
 2025-09-30,annual,CashAndCashEquivalents,3.5739e+09
 2025-09-30,annual,CashCashEquivalentsAndShortTermInvestments,3.5739e+09
 2025-09-30,annual,FreeCashFlow,9.116e+08
@@ -35,12 +41,6 @@ date,period,item,value
 2026-03-31,quarterly,NormalizedEBITDA,4.943e+08
 2026-03-31,quarterly,OrdinarySharesNumber,5.19621e+08
 2026-03-31,quarterly,TotalDebt,1.53941e+10
-2026-06-30,quarterly,CashAndCashEquivalents,3.7609e+09
-2026-06-30,quarterly,CashCashEquivalentsAndShortTermInvestments,3.7609e+09
-2026-06-30,quarterly,FreeCashFlow,5.662e+08
-2026-06-30,quarterly,NormalizedEBITDA,3.473e+08
-2026-06-30,quarterly,OrdinarySharesNumber,5.07507e+08
-2026-06-30,quarterly,TotalDebt,1.671e+10
 2026-09-30,annual,CashAndCashEquivalents,4.3899e+09
 2026-09-30,annual,CashCashEquivalentsAndShortTermInvestments,4.3899e+09
 2026-09-30,annual,FreeCashFlow,8.162e+08
