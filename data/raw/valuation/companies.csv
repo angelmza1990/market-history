@@ -39,7 +39,6 @@ APH,APH,Amphenol,Information Technology,Electronic Components
 APO,APO,Apollo Global Management,Financials,Asset Management & Custody Banks
 APP,APP,AppLovin,Communication Services,Advertising
 APTV,APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment
-ARE,ARE,Alexandria Real Estate Equities,Real Estate,Office REITs
 ARES,ARES,Ares Management,Financials,Asset Management & Custody Banks
 ATO,ATO,Atmos Energy,Utilities,Gas Utilities
 AVGO,AVGO,Broadcom,Information Technology,Semiconductors
@@ -279,6 +278,7 @@ LIN,LIN,Linde plc,Materials,Industrial Gases
 LITE,LITE,Lumentum,Information Technology,Communications Equipment
 LLY,LLY,Lilly (Eli),Health Care,Pharmaceuticals
 LMT,LMT,Lockheed Martin,Industrials,Aerospace & Defense
+LNG,LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation
 LNT,LNT,Alliant Energy,Utilities,Electric Utilities
 LOW,LOW,Lowe's,Consumer Discretionary,Home Improvement Retail
 LRCX,LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment
@@ -305,7 +305,6 @@ MLM,MLM,Martin Marietta Materials,Materials,Construction Materials
 MMM,MMM,3M,Industrials,Industrial Conglomerates
 MNST,MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
 MO,MO,Altria,Consumer Staples,Tobacco
-MOS,MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals
 MPC,MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing
 MPWR,MPWR,Monolithic Power Systems,Information Technology,Semiconductors
 MRK,MRK,Merck & Co.,Health Care,Pharmaceuticals
@@ -388,6 +387,7 @@ RJF,RJF,Raymond James Financial,Financials,Investment Banking & Brokerage
 RKT,RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
 RL,RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
 RMD,RMD,ResMed,Health Care,Health Care Equipment
+ROIV,ROIV,Roivant Sciences,Health Care,Biotechnology
 ROK,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
 ROL,ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services
 ROP,ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments
