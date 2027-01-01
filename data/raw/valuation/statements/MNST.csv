@@ -15,7 +15,6 @@ date,period,item,value
 2024-12-31,annual,NormalizedEBITDA,2.01073e+09
 2024-12-31,annual,OrdinarySharesNumber,1.94616e+09
 2024-12-31,annual,TotalDebt,3.73951e+08
-2025-03-31,quarterly,TotalDebt,1.99059e+08
 2025-09-30,quarterly,CashAndCashEquivalents,2.29294e+09
 2025-09-30,quarterly,CashCashEquivalentsAndShortTermInvestments,2.57933e+09
 2025-09-30,quarterly,FreeCashFlow,6.97223e+08
